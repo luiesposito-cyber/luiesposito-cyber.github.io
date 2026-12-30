@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Privacy policy – Swiss Job Radar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Privacy policy</h1>
+<p class="muted">Swiss Job Radar. Last updated: 30 December 2026.</p>
+<p>Swiss Job Radar is a personal job search tool. It is run by Luigi Esposito, who is also its only user, on his own Mac. This policy explains how the tool uses data from his Google account.</p>
+
+<h2>Google data it accesses</h2>
+<ul>
+<li><strong>Job alert emails.</strong> The tool reads only the emails under the Gmail label <code>SwissJobRadar</code>. To find that label, it also reads the list of label names.</li>
+<li><strong>Drafts.</strong> The tool creates email drafts, with attachments when needed. It never sends them: the user reviews and sends each one from Gmail.</li>
+</ul>
+
+<h2>Permissions it uses</h2>
+<ul>
+<li><code>https://www.googleapis.com/auth/gmail.readonly</code>, to read the job alerts.</li>
+<li><code>https://www.googleapis.com/auth/gmail.compose</code>, to create drafts.</li>
+</ul>
+<p>Google defines these permissions more broadly than the tool needs: the first covers the whole mailbox and the second also allows sending. The tool's own code restricts it to reading the emails under that label and creating drafts. It contains no function that sends email.</p>
+
+<h2>How the data is used</h2>
+<p>The job postings found in the alerts are added to the user's private list, ranked, and used to prepare applications. Google data is used for nothing else.</p>
+
+<h2>Where the data is kept</h2>
+<p>On the user's Mac. The tool has no server and no cloud database. It stores the job postings taken from the alerts and, for each alert, its Gmail identifier, sender, subject and date. The Google authorization is also stored on the Mac. Drafts are stored in the user's own Gmail account. The user can delete the local data at any time.</p>
+
+<h2>What is shared with third parties</h2>
+<p>The text of job alerts and job postings is sent to the <a href="https://www.anthropic.com/legal/privacy">Anthropic</a> API, which analyses it so that the tool can rank jobs and help write applications. This is the only third party that receives data obtained from Gmail for processing. When the tool looks up the full text of a posting, it opens the public web page of that posting, as a browser would.</p>
+<p>Data is not sold, not used for advertising, not passed to data brokers, not used to assess credit, and not used to train AI models by this tool or its author.</p>
+
+<h2>Limited Use</h2>
+<p>Swiss Job Radar's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. No person other than the user reads this data, unless the law requires it.</p>
+
+<h2>How to revoke access</h2>
+<p>Open <a href="https://myaccount.google.com/connections">your Google Account connections</a>, select Swiss Job Radar and remove its access. The tool can then no longer read emails or create drafts. Data already saved on the Mac stays there until the user deletes it.</p>
+
+<h2>Contact</h2>
+<p>Luigi Esposito, <a href="mailto:lui.esposito@gmail.com">lui.esposito@gmail.com</a></p>
+
+<footer class="muted"><a href="./">Swiss Job Radar home</a></footer>
+</main>
+</body>
+</html>
